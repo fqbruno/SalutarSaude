@@ -1,0 +1,5 @@
+contrato_id,empresa_nome,plano_nome,corretor_nome,status,vigencia_fim,num_vidas,risco_mensal,risco_anualizado
+4,Empresa A01 Ltda,Plano Premium 452,Igor Oliveira,ATIVO,2025-07-06,408,198111.3,2377335.5999999996
+11,Empresa E05 Ltda,Plano Premium 743,Eduardo Pereira,ATIVO,2025-07-10,635,166962.59,2003551.08
+59,Empresa W23 Ltda,Plano Flex 369,Igor Oliveira,ATIVO,2025-07-20,469,354045.78,4248549.36
+28,Empresa K11 Ltda,Plano Essencial 626,Gabriel Pereira,ATIVO,2025-07-24,470,346800.68,4161608.16

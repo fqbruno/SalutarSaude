@@ -1,0 +1,96 @@
+%% Modelo dimensional (star/constellation schema) — Camada Gold — Salutar Saude
+%% Dois fatos por diferenca de grao:
+%%   fato_vendas     -> 1 linha por contrato/apolice
+%%   fato_utilizacao -> 1 linha por evento de utilizacao
+%% Colunas espelham as tabelas materializadas em datalake/gold/.
+erDiagram
+    dim_operadora ||--o{ dim_plano : opera
+    dim_plano ||--o{ fato_vendas : plano
+    dim_empresa ||--o{ fato_vendas : contratante
+    dim_corretor ||--o{ fato_vendas : vendedor
+    dim_data ||--o{ fato_vendas : data_venda
+
+    dim_beneficiario ||--o{ fato_utilizacao : vida
+    dim_plano ||--o{ fato_utilizacao : plano
+    dim_empresa ||--o{ fato_utilizacao : contratante
+    dim_data ||--o{ fato_utilizacao : data_evento
+
+    fato_vendas ||--o{ fato_utilizacao : "bridge (contrato_id)"
+
+    dim_operadora {
+        int operadora_id PK
+        string operadora_nome
+    }
+    dim_plano {
+        int plano_id PK
+        int operadora_id FK
+        string plano_nome
+        string segmentacao
+        string acomodacao
+        bool tem_coparticipacao
+        double preco_vida_mes
+    }
+    dim_corretor {
+        int corretor_id PK
+        string corretor_nome
+        string regiao
+        string senioridade
+        date data_admissao
+    }
+    dim_empresa {
+        int empresa_id PK
+        string empresa_nome
+        string setor
+        string porte
+        string uf
+        date data_inicio_relacionamento
+    }
+    dim_beneficiario {
+        int beneficiario_id PK
+        int contrato_id FK
+        int empresa_id FK
+        date data_nascimento
+        string sexo
+        string tipo_beneficiario
+        date data_adesao
+        date data_cancelamento
+        bool ativo
+        int idade
+        string faixa_etaria
+    }
+    dim_data {
+        date data PK
+        int ano
+        int mes
+        string ano_mes
+        int trimestre
+    }
+    fato_vendas {
+        int contrato_id PK
+        int empresa_id FK
+        int plano_id FK
+        int corretor_id FK
+        date data_venda FK
+        date vigencia_inicio
+        date vigencia_fim
+        int num_vidas
+        double valor_mensal
+        double valor_anual
+        string status
+        bool is_renovacao
+        bool is_cancelado
+        bool is_vigente
+        bool flag_valor_imputado
+    }
+    fato_utilizacao {
+        int evento_id PK
+        int beneficiario_id FK
+        int contrato_id FK
+        int empresa_id FK
+        int plano_id FK
+        date data_evento FK
+        string tipo_evento
+        string especialidade
+        double valor_sinistro
+        string ano_mes
+    }

@@ -1,0 +1,12 @@
+# Pipeline (pandas) + verificacao/analise
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0        # buckets em parquet (opcional; sem ele cai p/ CSV)
+
+# Parte 2 (SQL analitico) — engine leve, sem Java
+duckdb>=0.10
+
+# Parte 3 (dashboard interativo)
+streamlit>=1.30
+plotly>=5.18
+matplotlib>=3.7        # PDF de evidencia offline

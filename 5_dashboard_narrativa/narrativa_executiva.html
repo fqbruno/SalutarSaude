@@ -1,0 +1,80 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salutar Saúde — Narrativa Executiva</title>
+<style>
+:root{--azul:#14476b;--verm:#c0392b;--verde:#1e8060;--tinta:#1f2937;--suave:#5b6b7b;--linha:#e2e8f0;--fundo:#f7fafc}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tinta);background:#fff;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.45}
+.cap{height:6px;background:linear-gradient(90deg,var(--azul),#2e86c1)}
+.wrap{max-width:820px;margin:0 auto;padding:30px 40px 24px}
+.sub{color:var(--suave);font-size:13px;margin:0}
+h1{font-size:23px;color:var(--azul);margin:4px 0 2px;letter-spacing:-.3px}
+.meta{color:#94a3b8;font-size:12px;margin:2px 0 14px}
+.kpis{display:flex;gap:10px;margin:0 0 16px}
+.kpi{flex:1;background:var(--fundo);border:1px solid var(--linha);border-radius:10px;padding:9px 12px}
+.kpi .v{font-size:19px;font-weight:700;color:var(--azul)}
+.kpi .l{font-size:10.5px;color:var(--suave);text-transform:uppercase;letter-spacing:.3px}
+h2{font-size:13px;color:var(--azul);text-transform:uppercase;letter-spacing:.6px;margin:16px 0 6px}
+.conc{display:flex;gap:12px;margin:9px 0}
+.num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:15px}
+.conc p{margin:2px 0;font-size:13.5px}
+.conc b{color:var(--tinta)}
+.rec{border:1px solid var(--linha);border-left:5px solid var(--verde);background:#f2faf6;border-radius:10px;padding:14px 18px;margin-top:8px}
+.rec h3{margin:0 0 4px;color:var(--verde);font-size:15px}
+.rec p{margin:5px 0;font-size:13.5px}
+.rec .imp{color:var(--verm);font-weight:600}
+.foot{margin-top:16px;padding-top:10px;border-top:1px solid var(--linha);color:#94a3b8;font-size:11px}
+b.az{color:var(--azul)} b.vm{color:var(--verm)}
+@media print{.wrap{max-width:none;padding:0 10mm} @page{margin:12mm} body{font-size:12px}}
+</style></head>
+<body><div class="cap"></div><div class="wrap">
+
+<p class="sub">Salutar Saúde · Time de Dados · leitura do dashboard</p>
+<h1>Relatório executivo: onde atuar agora</h1>
+<p class="meta">Data de referência 30/06/2025 · foco em quick wins (menor esforço, maior retorno)</p>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">70,6%</div><div class="l">Sinistralidade 12m</div></div>
+  <div class="kpi"><div class="v">R$ 12,8 mi</div><div class="l">Receita/ano a vencer em 30d</div></div>
+  <div class="kpi"><div class="v">10</div><div class="l">Empresas em risco</div></div>
+  <div class="kpi"><div class="v">97%</div><div class="l">Custo em cirurgia/internação</div></div>
+</div>
+
+<h2>Três conclusões</h2>
+
+<div class="conc"><div class="num">1</div><p>
+<b>Há receita imediata em risco — e ela mora em pouquíssimas contas.</b>
+Quatro contratos, somando <b class="az">R$ 12,8 mi/ano</b>, vencem nos próximos 30 dias. Três são
+rentáveis (reter). O quarto — <b class="vm">Empresa E05</b> — vence <b>e</b> opera a
+<b class="vm">125% de sinistralidade</b>: renovar no preço atual é assinar prejuízo.</p></div>
+
+<div class="conc"><div class="num">2</div><p>
+<b>A carteira está esquentando, mas o problema é concentrado.</b> A sinistralidade dos últimos
+12 meses subiu para <b class="az">70,6%</b> (ante 48% históricos), após o sinistro mensal
+<b>dobrar em seis meses</b>. Ainda assim, <b>10 empresas</b> concentram <b class="vm">R$ 12,6 mi</b>
+de perda técnica — não é preciso mexer em toda a base, e sim nesse grupo.</p></div>
+
+<div class="conc"><div class="num">3</div><p>
+<b>O custo é catastrófico e previsível na origem.</b> Cirurgias e internações são <b>97%</b> do
+gasto, e <b>20% dos beneficiários explicam 60%</b> do sinistro — com pico de uso logo após a
+adesão. A alavanca é gestão dos poucos casos de alto custo, não contenção difusa.</p></div>
+
+<h2>Recomendação — onde atuar</h2>
+<div class="rec">
+  <h3>Trabalhar a régua de renovação com o filtro de risco (quick win)</h3>
+  <p>O menor esforço com o maior retorno é uma lista de <b>poucas contas nominais</b>, já pronta
+  no dashboard: <b>reter os 3 contratos rentáveis</b> que vencem em 30 dias e
+  <b>reprecificar/condicionar a renovação da Empresa E05</b> (vence e está no vermelho).
+  <span class="imp">Protege ~R$ 12,8 mi/ano de receita e corrige R$ 2,0 mi de contrato deficitário</span>,
+  com ação puramente comercial e imediata.</p>
+  <p>Em seguida, com o mesmo baixo esforço, <b>ativar o acompanhamento mensal de sinistralidade</b>
+  (tabela Gold já disponível) para que a régua de renovação passe a cruzar risco automaticamente —
+  transformando o quick win em rotina.</p>
+</div>
+
+<p class="foot">Fonte: camada Gold (dashboard) · sinistralidade = sinistro ÷ prêmio ganho, janela de
+12 meses até 30/06/2025 · limiar de risco no quartil superior da carteira. Ação de maior alcance
+e prazo (gestão de casos catastróficos, ~R$ 5,5–11 mi/ano) detalhada no relatório de insights.</p>
+
+</div></body></html>
